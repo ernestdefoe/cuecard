@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Cuecard\Tests\integration\api;
+namespace ErnestDefoe\Cuecard\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Cuecard\Macro;
+use ErnestDefoe\Cuecard\Macro;
 use Flarum\Discussion\Discussion;
 use Flarum\Group\Group;
 use Flarum\Post\Post;

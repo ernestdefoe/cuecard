@@ -45,12 +45,13 @@
     "prefer-stable": true,
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Cuecard\\": "src/"
-        }
+            "ErnestDefoe\\Cuecard\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Cuecard\\Tests\\": "tests/"
+            "ErnestDefoe\\Cuecard\\Tests\\": "tests/"
         }
     },
     "require-dev": {

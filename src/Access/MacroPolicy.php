@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Cuecard\Access;
+namespace ErnestDefoe\Cuecard\Access;
 
-use Ernestdefoe\Cuecard\Macro;
-use Ernestdefoe\Cuecard\Permissions;
+use ErnestDefoe\Cuecard\Macro;
+use ErnestDefoe\Cuecard\Permissions;
 use Flarum\User\Access\AbstractPolicy;
 use Flarum\User\User;
 

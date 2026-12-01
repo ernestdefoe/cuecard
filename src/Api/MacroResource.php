@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Cuecard\Api;
+namespace ErnestDefoe\Cuecard\Api;
 
-use Ernestdefoe\Cuecard\Macro;
-use Ernestdefoe\Cuecard\Permissions;
+use ErnestDefoe\Cuecard\Macro;
+use ErnestDefoe\Cuecard\Permissions;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;

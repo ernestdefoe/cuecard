@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Cuecard;
+namespace ErnestDefoe\Cuecard;
 
 final class Permissions
 {

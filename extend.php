@@ -1,10 +1,10 @@
 <?php
 
-use Ernestdefoe\Cuecard\Access\MacroPolicy;
-use Ernestdefoe\Cuecard\Api\MacroResource;
-use Ernestdefoe\Cuecard\Macro;
-use Ernestdefoe\Cuecard\Permissions;
-use Ernestdefoe\Cuecard\ReplyActions;
+use ErnestDefoe\Cuecard\Access\MacroPolicy;
+use ErnestDefoe\Cuecard\Api\MacroResource;
+use ErnestDefoe\Cuecard\Macro;
+use ErnestDefoe\Cuecard\Permissions;
+use ErnestDefoe\Cuecard\ReplyActions;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Api\Resource\PostResource;
@@ -73,5 +73,5 @@ return [
         ->listen(Deleted::class, fn (Deleted $event) => Macro::query()->where('user_id', $event->user->id)->delete()),
 
     (new Extend\ServiceProvider())
-        ->register(\Ernestdefoe\Cuecard\Provider::class),
+        ->register(\ErnestDefoe\Cuecard\Provider::class),
 ];

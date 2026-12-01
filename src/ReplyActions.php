@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Cuecard;
+namespace ErnestDefoe\Cuecard;
 
 use Flarum\Api\Client;
 use Flarum\Api\Context;
