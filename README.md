@@ -36,9 +36,11 @@ Saved replies for [Flarum 2](https://flarum.org). Staff keep the answers they ty
 
 ```sh
 composer require ernestdefoe/cuecard
-php flarum migrate
+php flarum extension:enable ernestdefoe-cuecard
 php flarum cache:clear
 ```
+
+Enabling runs its migrations; you can also enable it in the admin panel instead of with the command.
 
 ## Updating
 
