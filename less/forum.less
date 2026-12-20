@@ -20,7 +20,8 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 0 2px 0 8px;
+  padding-block: 0;
+  padding-inline: 8px 2px;
   border-radius: 12px;
   background: var(--control-bg);
   color: var(--control-color);
@@ -71,7 +72,7 @@
   border: 0;
   background: none;
   color: inherit;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 }
 .CuecardPicker-title {
@@ -79,12 +80,12 @@
   font-weight: bold;
 }
 .CuecardPicker-badges {
-  margin-left: 6px;
+  margin-inline-start: 6px;
   font-size: 11px;
   color: var(--muted-color);
 
   .icon + .icon {
-    margin-left: 4px;
+    margin-inline-start: 4px;
   }
 }
 .CuecardPicker-preview {
@@ -98,7 +99,7 @@
 .CuecardPicker-controls {
   display: flex;
   flex-shrink: 0;
-  padding-right: 4px;
+  padding-inline-end: 4px;
 }
 .CuecardPicker-empty {
   text-align: center;
@@ -191,7 +192,7 @@
   margin: 6px 0;
 }
 .CuecardEditor-tag--child {
-  padding-left: 12px;
+  padding-inline-start: 12px;
 }
 .CuecardEditor-tagColor {
   display: inline-block;
